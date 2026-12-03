@@ -36,6 +36,16 @@ replicaCount: 2
 # -- Minimum seconds a new pod must stay Ready before the Deployment counts it as available. 0 leaves it unset.
 minReadySeconds: 0
 
+# -- Liveness probe for the cloudflared container. cloudflared reconnects to the edge on its own within seconds, so the kubelet restarts it only after `/ready` has failed for about a minute.
+livenessProbe:
+  httpGet:
+    path: /ready
+    port: 2000
+  initialDelaySeconds: 10
+  periodSeconds: 10
+  timeoutSeconds: 3
+  failureThreshold: 6
+
 # -- Readiness probe for the cloudflared container. `/ready` returns 200 only while cloudflared has an active connection to the Cloudflare edge.
 readinessProbe:
   httpGet:
