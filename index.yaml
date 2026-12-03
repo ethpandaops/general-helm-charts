@@ -108,6 +108,19 @@ entries:
     version: 0.0.1
   chproxy:
   - apiVersion: v2
+    created: "2026-12-03T04:07:32.895043265Z"
+    description: HTTP proxy and load balancer for ClickHouse
+    digest: da24e3880800bd090523100f16253885477477bcae39707f3a7519b4c8fa7e66
+    home: https://www.chproxy.org
+    maintainers:
+    - email: andrew.davis@ethereum.org
+      name: savid
+    name: chproxy
+    type: application
+    urls:
+    - https://github.com/ethpandaops/general-helm-charts/releases/download/chproxy-0.0.4/chproxy-0.0.4.tgz
+    version: 0.0.4
+  - apiVersion: v2
     created: "2026-11-27T01:30:21.43960402Z"
     description: HTTP proxy and load balancer for ClickHouse
     digest: 6eb4dc178efe8b3417ac2180bb0a99dd095ebbc50826d577ee3cd674e6c7c2aa
@@ -476,4 +489,4 @@ entries:
     urls:
     - https://github.com/ethpandaops/general-helm-charts/releases/download/raw-configmap-0.1.0/raw-configmap-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-02T05:05:06.496278232Z"
+generated: "2026-12-03T04:07:32.89511532Z"
