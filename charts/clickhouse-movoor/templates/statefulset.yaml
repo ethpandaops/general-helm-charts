@@ -108,6 +108,11 @@ spec:
         {{- if .Values.extraEnv }}
           {{- toYaml .Values.extraEnv | nindent 10 }}
         {{- end }}
+        {{- with .Values.envFromSecret }}
+        envFrom:
+          - secretRef:
+              name: {{ . }}
+        {{- end }}
       {{- if .Values.extraContainers }}
         {{ toYaml .Values.extraContainers | nindent 8}}
       {{- end }}

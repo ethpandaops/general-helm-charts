@@ -1,6 +1,6 @@
 # clickhouse-movoor
 
-![Version: 0.0.2](https://img.shields.io/badge/Version-0.0.2-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
+![Version: 0.0.3](https://img.shields.io/badge/Version-0.0.3-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
 
 A ClickHouse storage tiering operator that moves cold MergeTree partitions to colder disks
 
@@ -10,6 +10,7 @@ A ClickHouse storage tiering operator that moves cold MergeTree partitions to co
 
 | Name | Email | Url |
 | ---- | ------ | --- |
+| envFromSecret | string | `""` | Name of an existing Secret whose keys are all injected as env variables (envFrom), instead of secretEnv |
 | savid | andrew.davis@ethereum.org |  |
 
 ## Values
