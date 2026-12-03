@@ -28,6 +28,9 @@ image:
 # -- Secret env variables injected via a created secret
 secretEnv: {}
 
+# -- Name of an existing Secret whose keys are all injected as env variables (envFrom), instead of secretEnv
+envFromSecret: ""
+
 # -- Command arguments
 args: []
 
