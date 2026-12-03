@@ -10,7 +10,6 @@ A ClickHouse storage tiering operator that moves cold MergeTree partitions to co
 
 | Name | Email | Url |
 | ---- | ------ | --- |
-| envFromSecret | string | `""` | Name of an existing Secret whose keys are all injected as env variables (envFrom), instead of secretEnv |
 | savid | andrew.davis@ethereum.org |  |
 
 ## Values
@@ -35,6 +34,7 @@ A ClickHouse storage tiering operator that moves cold MergeTree partitions to co
 | containerSecurityContext | object | See `values.yaml` | The security context for containers |
 | customArgs | list | `[]` | Custom args for the clickhouse-movoor container |
 | customCommand | list | `[]` | Command replacement for the clickhouse-movoor container |
+| envFromSecret | string | `""` | Name of an existing Secret whose keys are all injected as env variables (envFrom), instead of secretEnv |
 | extraContainers | list | `[]` | Additional containers |
 | extraEnv | list | `[]` | Additional env variables |
 | extraPodPorts | list | `[]` | Extra Pod ports |
