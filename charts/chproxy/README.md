@@ -1,7 +1,7 @@
 
 # chproxy
 
-![Version: 0.0.3](https://img.shields.io/badge/Version-0.0.3-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
+![Version: 0.0.4](https://img.shields.io/badge/Version-0.0.4-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
 
 HTTP proxy and load balancer for ClickHouse
 
@@ -35,6 +35,7 @@ HTTP proxy and load balancer for ClickHouse
 | customArgs | list | `[]` | Custom args for the chproxy container |
 | customCommand | list | `[]` | Command replacement for the chproxy container |
 | dnsPolicy | string | `"ClusterFirst"` | DNS policy for the pod (set to ClusterFirstWithHostNet when using hostNetwork) |
+| envFromSecret | string | `""` | Name of an existing Secret whose keys are all injected as env variables (envFrom), instead of secretEnv |
 | extraContainers | list | `[]` | Additional containers |
 | extraEnv | list | `[]` | Additional env variables |
 | extraPodPorts | list | `[]` | Extra Pod ports |
