@@ -36,7 +36,7 @@ replicaCount: 2
 # -- Minimum seconds a new pod must stay Ready before the Deployment counts it as available. 0 leaves it unset.
 minReadySeconds: 0
 
-# -- Liveness probe for the cloudflared container. cloudflared reconnects to the edge on its own within seconds, so the kubelet restarts it only after `/ready` has failed for about a minute.
+# -- Liveness probe for the cloudflared container. cloudflared reconnects to the edge on its own within seconds, so the kubelet restarts it only after `/ready` has failed for about a minute. Set it to `null` to remove the probe. To use another handler, such as `tcpSocket`, also set `httpGet: null`: Helm merges your probe into this default, and Kubernetes rejects a probe with two handlers. From a parent chart, `null` takes effect only with Helm 3.17.1 or later.
 livenessProbe:
   httpGet:
     path: /ready
@@ -46,7 +46,7 @@ livenessProbe:
   timeoutSeconds: 3
   failureThreshold: 6
 
-# -- Readiness probe for the cloudflared container. `/ready` returns 200 only while cloudflared has an active connection to the Cloudflare edge.
+# -- Readiness probe for the cloudflared container. `/ready` returns 200 only while cloudflared has an active connection to the Cloudflare edge. Remove it or change its handler with `null` as described for `livenessProbe`.
 readinessProbe:
   httpGet:
     path: /ready
