@@ -204,6 +204,19 @@ entries:
     version: 0.0.1
   cloudflare-tunnel:
   - apiVersion: v2
+    created: "2026-12-08T05:07:04.407102819Z"
+    description: Creation of a cloudflared deployment - a reverse tunnel for an environment
+    digest: d43a5bff646974c292a6e61dd74db9c5c27982cc6ab9a2feaeca68b54efa6816
+    icon: https://developers.cloudflare.com/cloudflare-one/favicon-32x32.png
+    maintainers:
+    - email: busa.barnabas@gmail.com
+      name: barnabasbusa
+    name: cloudflare-tunnel
+    type: application
+    urls:
+    - https://github.com/ethpandaops/general-helm-charts/releases/download/cloudflare-tunnel-0.6.0/cloudflare-tunnel-0.6.0.tgz
+    version: 0.6.0
+  - apiVersion: v2
     created: "2026-11-28T00:31:53.789965698Z"
     description: Creation of a cloudflared deployment - a reverse tunnel for an environment
     digest: d3b5bef7dca3f771393aa062f7ad3b218787b715aaf7b0461002f8c596f4a61c
@@ -503,4 +516,4 @@ entries:
     urls:
     - https://github.com/ethpandaops/general-helm-charts/releases/download/raw-configmap-0.1.0/raw-configmap-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-03T05:48:53.761968564Z"
+generated: "2026-12-08T05:07:04.407145904Z"
