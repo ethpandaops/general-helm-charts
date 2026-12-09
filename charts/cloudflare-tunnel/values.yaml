@@ -36,6 +36,9 @@ replicaCount: 2
 # -- Minimum seconds a new pod must stay Ready before the Deployment counts it as available. 0 leaves it unset.
 minReadySeconds: 0
 
+# -- The Deployment's update strategy, rendered as given. Empty leaves the Kubernetes default (RollingUpdate, 25% surge and unavailable). To have each new connector join the edge before an old one stops, use `{type: RollingUpdate, rollingUpdate: {maxSurge: 1, maxUnavailable: 0}}`.
+strategy: {}
+
 # -- Liveness probe for the cloudflared container. cloudflared reconnects to the edge on its own within seconds, so the kubelet restarts it only after `/ready` has failed for about a minute. Set it to `null` to remove the probe. To use another handler, such as `tcpSocket`, also set `httpGet: null`: Helm merges your probe into this default, and Kubernetes rejects a probe with two handlers. From a parent chart, `null` takes effect only with Helm 3.17.1 or later.
 livenessProbe:
   httpGet:

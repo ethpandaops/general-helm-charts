@@ -1,6 +1,6 @@
 # cloudflare-tunnel
 
-![Version: 0.6.0](https://img.shields.io/badge/Version-0.6.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
+![Version: 0.7.0](https://img.shields.io/badge/Version-0.7.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
 
 Creation of a cloudflared deployment - a reverse tunnel for an environment
 
@@ -39,4 +39,5 @@ Creation of a cloudflared deployment - a reverse tunnel for an environment
 | securityContext.readOnlyRootFilesystem | bool | `true` |  |
 | serviceAccount.annotations | object | `{}` |  |
 | serviceAccount.name | string | `""` |  |
+| strategy | object | `{}` | The Deployment's update strategy, rendered as given. Empty leaves the Kubernetes default (RollingUpdate, 25% surge and unavailable). To have each new connector join the edge before an old one stops, use `{type: RollingUpdate, rollingUpdate: {maxSurge: 1, maxUnavailable: 0}}`. |
 | tolerations | list | `[]` |  |
