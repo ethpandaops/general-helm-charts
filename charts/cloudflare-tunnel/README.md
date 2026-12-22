@@ -1,6 +1,6 @@
 # cloudflare-tunnel
 
-![Version: 0.6.0](https://img.shields.io/badge/Version-0.6.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
+![Version: 0.7.0](https://img.shields.io/badge/Version-0.7.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
 
 Creation of a cloudflared deployment - a reverse tunnel for an environment
 
@@ -31,6 +31,7 @@ Creation of a cloudflared deployment - a reverse tunnel for an environment
 | podDisruptionBudget | object | `{"minAvailable":1}` | Define the PodDisruptionBudget spec If not set then a PodDisruptionBudget will not be created |
 | podSecurityContext.runAsNonRoot | bool | `true` |  |
 | podSecurityContext.runAsUser | int | `65532` |  |
+| priorityClassName | string | `""` | PriorityClass of the pods. Empty leaves it unset. |
 | readinessProbe | object | `{"failureThreshold":1,"httpGet":{"path":"/ready","port":2000},"periodSeconds":2}` | Readiness probe for the cloudflared container. `/ready` returns 200 only while cloudflared has an active connection to the Cloudflare edge. Remove it or change its handler with `null` as described for `livenessProbe`. |
 | replicaCount | int | `2` |  |
 | resources | object | `{}` |  |
